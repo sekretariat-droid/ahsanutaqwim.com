@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cara Bergabung & Pendaftaran — Pondok Pesantren Insani Ahsanu Taqwim</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <script defer src="assets/js/main.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="assets/images/logo.png" alt="Logo" /></a>
+      <nav class="main-nav">
+        <a href="gabung.html">Cara Bergabung</a>
+        <a href="kontak.html">Kontak</a>
+      </nav>
+      <button class="nav-toggle">☰</button>
+    </div>
+  </header>
+
+  <main class="container page">
+    <h2>Cara Bergabung</h2>
+    <ol>
+      <li>Isi formulir pendaftaran online di bawah ini.</li>
+      <li>Unggah dokumen: akta kelahiran, kartu keluarga, rapor terakhir, dan pas foto.</li>
+      <li>Ikuti tes seleksi (tes wawancara & baca Al-Quran jika diperlukan).</li>
+      <li>Pengumuman dan registrasi ulang jika diterima.</li>
+    </ol>
+
+    <h3>Formulir Pendaftaran Online</h3>
+    <form id="applyForm" action="https://formspree.io/f/your-form-id" method="POST" enctype="multipart/form-data">
+      <label>Nama Lengkap <input name="nama" type="text" required /></label>
+      <label>Tanggal Lahir <input name="ttl" type="date" required /></label>
+      <label>Jenis Kelamin
+        <select name="jk" required>
+          <option value="">--Pilih--</option>
+          <option value="L">Laki-laki</option>
+          <option value="P">Perempuan</option>
+        </select>
+      </label>
+      <label>Alamat <textarea name="alamat" required></textarea></label>
+      <label>Program Pilihan
+        <select name="program" required>
+          <option value="Tahfizh">Tahfizh</option>
+          <option value="Diniyah">Diniyah</option>
+          <option value="Umum+Vokasi">Umum + Vokasi</option>
+        </select>
+      </label>
+
+      <label>Unggah Dokumen (opsional pada demo) <input name="dokumen" type="file" /></label>
+
+      <input class="btn primary" type="submit" value="Kirim Pendaftaran" />
+    </form>
+
+    <p>Catatan: Ganti action form ke endpoint Formspree Anda atau backend milik pesantren untuk menerima pendaftaran secara real.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <h4>Pondok Pesantren Insani Ahsanu Taqwim</h4>
+      <p>Alamat: Dukuh Jingin, Desa Margomulyo, Kec. Seyegan, Kab. Sleman, DI Yogyakarta</p>
+      <p>Email: <a href="mailto:sekretariat@ahsanutaqwim.com">sekretariat@ahsanutaqwim.com</a> | Telp/WA: <a href="tel:+6282134975777">082134975777</a></p>
+      <div>© 2025 Pondok Pesantren Insani Ahsanu Taqwim</div>
+    </div>
+  </footer>
+</body>
+</html>

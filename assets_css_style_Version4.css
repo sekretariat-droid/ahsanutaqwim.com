@@ -1,0 +1,121 @@
+:root{
+  --primary:#0b6b3a;   /* hijau utama */
+  --accent:#88c99a;    /* hijau terang */
+  --bg:#fbfff9;        /* latar hangat */
+  --muted:#3b5b46;
+  --text:#0b2f1f;
+  --max-width:1100px;
+  --radius:8px;
+  --pattern-url: "../images/pattern.svg";
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.6}
+.container{max-width:var(--max-width);margin:0 auto;padding:1rem}
+
+.site-header{
+  background: linear-gradient(180deg, rgba(11,107,58,0.08), rgba(136,201,154,0.02));
+  border-bottom:1px solid rgba(11,107,58,0.08);
+  position:relative;
+  overflow:hidden;
+}
+.site-header::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background-image: url(var(--pattern-url));
+  background-repeat: repeat;
+  background-size: 220px;
+  opacity:0.12;
+  pointer-events:none;
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:0.8rem 0;position:relative;z-index:1}
+.brand{display:flex;gap:0.75rem;align-items:center;text-decoration:none;color:inherit}
+.logo{height:64px; width:auto}
+.main-nav a{margin-left:0.75rem;text-decoration:none;color:var(--muted);font-weight:600}
+.main-nav .cta{background:var(--primary);color:#fff;padding:0.5rem 0.75rem;border-radius:6px;text-decoration:none}
+.nav-toggle{display:none;background:none;border:0;font-size:1.1rem;color:var(--primary)}
+
+.hero{
+  padding:2.5rem 0;
+  position:relative;
+  overflow:hidden;
+  background: linear-gradient(90deg, rgba(11,107,58,0.04), rgba(136,201,154,0.02));
+}
+.hero::after{
+  content:"";
+  position:absolute;
+  right:-10%;
+  top:-10%;
+  width:520px;
+  height:520px;
+  background-image: url("../images/pattern.svg");
+  background-size:contain;
+  opacity:0.08;
+  transform:rotate(15deg);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1fr 360px;gap:1.25rem;align-items:center}
+.hero h2{margin:0 0 0.5rem 0;color:var(--primary)}
+.hero p{color:var(--muted)}
+.hero-media img{max-width:100%;display:block;border-radius:12px;box-shadow:0 6px 20px rgba(11,107,58,0.06)}
+
+.btn{display:inline-block;padding:0.55rem 0.95rem;border-radius:8px;text-decoration:none;color:var(--primary);border:1px solid rgba(11,107,58,0.12);background:#fff;font-weight:600}
+.btn.primary{background:var(--primary);color:#fff;border:0;box-shadow:0 6px 18px rgba(11,107,58,0.08)}
+.btn.ghost{background:transparent;border:1px dashed rgba(11,107,58,0.18);color:var(--primary)}
+
+.quick-links h3{margin-top:1.5rem;color:var(--primary)}
+.cards-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.card{display:block;padding:1rem;border-radius:10px;border:1px solid rgba(11,107,58,0.06);text-decoration:none;color:inherit;background:linear-gradient(180deg, rgba(255,255,255,0.98), rgba(255,255,255,0.9))}
+
+.about-snapshot .split{display:flex;gap:1rem;align-items:flex-start}
+.stats{display:flex;gap:1rem}
+.stat{background:#fff;padding:1rem;border-radius:8px;text-align:center;border:1px solid rgba(11,107,58,0.06);min-width:110px}
+.stat strong{display:block;color:var(--primary);font-size:1.35rem}
+
+.page{padding:2rem 0}
+.facilities{list-style:none;padding:0}
+.facilities li{background:#fff;padding:0.9rem;border-radius:10px;margin:0.6rem 0;border:1px solid rgba(11,107,58,0.06)}
+
+.site-footer{
+  background: linear-gradient(180deg, rgba(11,107,58,0.03), rgba(11,107,58,0.01));
+  border-top:1px solid rgba(11,107,58,0.04);
+  position:relative;
+  overflow:hidden;
+  margin-top:2rem;
+  padding:1.5rem 0;
+}
+.site-footer::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background-image: url(var(--pattern-url));
+  background-repeat: repeat;
+  background-size: 220px;
+  opacity:0.06;
+  pointer-events:none;
+}
+.footer-grid{display:flex;gap:2rem;justify-content:space-between;align-items:flex-start;position:relative;z-index:1}
+.footer-grid h4{margin:0 0 0.5rem 0;color:var(--primary)}
+
+h2,h3{position:relative;padding-bottom:0.9rem}
+h2::after, h3::after{
+  content:"";
+  display:block;
+  width:62px;
+  height:12px;
+  background-image: url('../images/pattern.svg');
+  background-size: cover;
+  opacity:0.14;
+  margin-top:8px;
+  transform:translateY(4px);
+}
+
+/* small screens */
+@media(max-width:900px){
+  .hero-grid{grid-template-columns:1fr}
+  .about-snapshot .split{flex-direction:column}
+  .nav-toggle{display:block}
+  .main-nav{display:none}
+}
